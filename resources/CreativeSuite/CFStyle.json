@@ -1,0 +1,15 @@
+{
+  "name": "CinterForge Navy",
+  "schemaVersion": 1,
+  "source": "Visual interpretation of Collection screenshot; not sampled from production CSS",
+  "colors": {
+    "windowBackground": "#101C2D", "workspaceBackground": "#0C1726", "panelBackground": "#16263B",
+    "raisedBackground": "#1D3049", "border": "#31465F", "primaryText": "#F2F6FC",
+    "secondaryText": "#AEB9C8", "disabledText": "#667487", "accent": "#2386D8",
+    "selection": "#246FA8", "hover": "#23425F", "error": "#E05252",
+    "warning": "#E6A23C", "success": "#54B879"
+  },
+  "typography": {"uiFont": "Inter", "uiSize": 13, "headingSize": 14, "secondarySize": 11},
+  "geometry": {"toolbarSize": 36, "iconSize": 20, "panelSpacing": 6, "controlHeight": 28, "density": "compact"},
+  "workspace": {"primaryTools": "left", "leftDock": true, "rightDock": true, "bottomDock": true, "defaultWorkspace": "CinterForge"}
+}

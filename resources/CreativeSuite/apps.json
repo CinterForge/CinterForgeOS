@@ -1,0 +1,115 @@
+[
+  {
+    "name": "GIMP",
+    "category": "Image",
+    "icon": "https://www.google.com/s2/favicons?domain=www.gimp.org&sz=128",
+    "links": {
+      "product": "https://www.gimp.org/",
+      "downloads": "https://www.gimp.org/downloads/",
+      "donate": "https://www.gimp.org/donating/",
+      "windows": "https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.6-setup.exe",
+      "macos": "https://download.gimp.org/gimp/v3.2/macos/gimp-3.2.6-arm64.dmg"
+    },
+    "styleKey": "GIMP",
+    "note": ""
+  },
+  {
+    "name": "Krita",
+    "category": "Image",
+    "icon": "https://www.google.com/s2/favicons?domain=krita.org&sz=128",
+    "links": {
+      "product": "https://krita.org/en/",
+      "downloads": "https://krita.org/en/download/",
+      "donate": "https://krita.org/en/donations/",
+      "windows": "https://download.kde.org/stable/krita/5.3.4.1/krita-x64-5.3.4.1-setup.exe",
+      "macos": "https://download.kde.org/stable/krita/5.3.4.1/krita-5.3.4.1-signed.dmg"
+    },
+    "styleKey": "Krita",
+    "note": ""
+  },
+  {
+    "name": "Inkscape",
+    "category": "Vector",
+    "icon": "https://www.google.com/s2/favicons?domain=inkscape.org&sz=128",
+    "links": {
+      "product": "https://inkscape.org/",
+      "downloads": "https://inkscape.org/release/",
+      "donate": "https://inkscape.org/support-us/donate/",
+      "windows": "https://inkscape.org/gallery/item/59502/inkscape-1.4.4_2026-05-05_dcaf3e7-x64.signed.exe",
+      "macos": "https://media.inkscape.org/dl/resources/file/Inkscape-1.4.4_arm64.dmg"
+    },
+    "styleKey": "Inkscape",
+    "note": ""
+  },
+  {
+    "name": "Scribus",
+    "category": "Document",
+    "icon": "https://www.google.com/s2/favicons?domain=www.scribus.net&sz=128",
+    "links": {
+      "product": "https://www.scribus.net/",
+      "downloads": "https://www.scribus.net/downloads/",
+      "donate": "https://www.scribus.net/contribute/",
+      "windows": "https://sourceforge.net/projects/scribus/files/scribus-devel/1.7.3/scribus-1.7.3-windows-x64.exe",
+      "macos": "https://sourceforge.net/projects/scribus/files/scribus-devel/1.7.3/scribus-1.7.3-arm64.dmg"
+    },
+    "styleKey": "Scribus",
+    "note": ""
+  },
+  {
+    "name": "Blender",
+    "category": "3D",
+    "icon": "https://www.google.com/s2/favicons?domain=www.blender.org&sz=128",
+    "links": {
+      "product": "https://www.blender.org/",
+      "downloads": "https://www.blender.org/download/",
+      "donate": "https://fund.blender.org/",
+      "windows": "https://download.blender.org/release/Blender5.2/blender-5.2.2-windows-x64.zip",
+      "macos": "https://download.blender.org/release/Blender5.2/blender-5.2.2-macos-arm64.dmg"
+    },
+    "styleKey": "Blender",
+    "note": "Browser verification required; save installer to Downloads to continue.",
+    "downloadMode": "browser"
+  },
+  {
+    "name": "Kdenlive",
+    "category": "Video",
+    "icon": "https://www.google.com/s2/favicons?domain=kdenlive.org&sz=128",
+    "links": {
+      "product": "https://kdenlive.org/",
+      "downloads": "https://kdenlive.org/en/download/",
+      "donate": "https://kdenlive.org/fund/",
+      "windows": "https://download.kde.org/stable/kdenlive/26.08/windows/kdenlive-26.08.1.exe",
+      "macos": "https://download.kde.org/stable/kdenlive/26.08/macOS/kdenlive-26.08.1-arm64.dmg"
+    },
+    "styleKey": "Kdenlive",
+    "note": ""
+  },
+  {
+    "name": "Natron",
+    "category": "Video",
+    "icon": "https://www.google.com/s2/favicons?domain=natrongithub.github.io&sz=128",
+    "links": {
+      "product": "https://natrongithub.github.io/",
+      "downloads": "https://natrongithub.github.io/",
+      "donate": "https://natrongithub.github.io/about",
+      "windows": "https://github.com/NatronGitHub/Natron/releases/download/v2.6.0-alpha1/Natron-RB-2.6-202305242302-b9a9b81-Windows-x86_64.zip",
+      "macos": "https://github.com/NatronGitHub/Natron/releases/download/v2.6.0-alpha1/Natron-RB-2.6-202305220414-dc73d01-macOS12-arm64.dmg"
+    },
+    "styleKey": "Natron",
+    "note": "Natron 2.6 alpha prerelease (macOS ARM64 / Windows x86-64)."
+  },
+  {
+    "name": "Tenacity",
+    "category": "Sound",
+    "icon": "https://www.google.com/s2/favicons?domain=tenacityaudio.org&sz=128",
+    "links": {
+      "product": "https://tenacityaudio.org/",
+      "downloads": "https://tenacityaudio.org/",
+      "donate": "https://tenacityaudio.org/",
+      "windows": "https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-win-1.3.5-x64.exe",
+      "macos": "https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-macos-1.3.5-Apple%20Silicon.dmg"
+    },
+    "styleKey": "Tenacity",
+    "note": ""
+  }
+]
